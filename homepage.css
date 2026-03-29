@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mea+Culpa&family=Smooch+Sans:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geo:ital@0;1&display=swap');
+
+html
+{
+  box-sizing: border-box;
+  background-color: #2C2C2C;
+  height: 100%;
+}
+
+* 
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+body
+{
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: #2C2C2C;
+}
+
+main
+{
+	flex: 1;
+	border: solid;
+	background-color: black;
+}
+
+
+/* ----------------------------------------------------The Header Section------------------------------------------ */
+header
+{
+
+	background-color: #2C2C2C;
+	display: flex;
+	justify-content: center;
+}
+
+#name-container
+{
+	width: 1000px;
+	border-bottom: solid white 3px;
+}
+
+#name
+{
+font-family: "Mea Culpa", cursive;
+font-weight: 200;
+font-style: normal;
+font-size: 100px;
+color: White;
+
+border: none;
+text-align: center;
+}
+
+
+
+/* ----------------------------------------------------The First Section------------------------------------------ */
+#Section-1
+{
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	align-items: center;
+	border: none;
+	margin-bottom: 50px;
+	background-color: black;
+	background: linear-gradient(178deg,rgba(0, 0, 0, 1) 55%, rgba(44, 44, 44, 1) 89%);
+}
+
+#section-1-header
+{
+	color: white;
+	margin-bottom: 10px; margin-top: 50px;
+  font-family: "Tangerine", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+
+  padding-bottom: 5px;
+}
+
+.photo-param
+{
+	border-radius: 10px;
+	width: auto;
+	height: 35rem;
+	border: none;
+	transition: box-shadow 0.7s ease;
+}
+
+.photo-param:hover
+{
+	 box-shadow: 0 8px 45px white; 
+}
+
+#container-1
+{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: white;
+  padding: 5px;
+  gap: 5px;
+  height: auto; width: auto;
+}
+
+/* ----------------------------------------------------The Transition Section------------------------------------------ */
+#section-transition
+{
+background: #2C2C2C;
+background: linear-gradient(180deg,rgba(44, 44, 44, 1) 33%, rgba(133, 57, 83, 1) 76%);
+}
+
+
+/* ----------------------------------------------------The Second Section------------------------------------------ */
+/* NOTE: Width of page is 1366px*/
+#section-2
+{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	background-color: #853953;
+
+	padding-bottom: 100px;
+}
+
+#section-2-header
+{
+ margin-bottom: 10px;
+ background-color: #853953;
+ color: white;
+ font-family: "Tangerine", cursive;
+ font-weight: 400;
+ font-style: normal;
+ font-size: 75px;
+}
+
+.master-block-1
+{
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+}
+
+.fun-fact-text-1
+{
+width: 500px;
+color: white;
+margin-top: 10px;
+margin-bottom: 10px;
+
+font-family: "Geo", sans-serif;
+font-weight: 400;
+font-style: italic;
+}
+
+.block-2-a
+{
+	width: 1000px;
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+	background-color: #715A5A;
+
+	border-top: solid white;
+}
+
+.master-block
+{
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	height: auto;
+}
+
+.fun-fact-text
+{
+	color: white;
+	display: flex;
+	justify-content: center;
+	width: 400px; height: 150px;
+	font-family: "Geo", sans-serif;
+	font-weight: 400;
+	font-style: italic;
+
+}
+
+.block-1
+{
+	width: 500px; height: auto;
+	border: none;
+}
+
+.block-2
+{
+width: 500px; 
+background-color: #9E9E9E;
+display: flex;
+justify-content: center;
+text-align: center;
+}
+
+/* ----------------------------------------------------The Footer Section------------------------------------------ */
+footer
+{
+	height: 5rem;
+	border: dotted;
+	background-color: #4e2430;
+}
+
+
+/* ----------------------------------------------------The Gallery Section------------------------------------------ */
+#section-3
+{
+	display: flex;
+	flex-direction: column;
+	background-color: #715A5A;
+}
+
+#section-3-header
+{
+	padding: 10px;
+ color: white;
+ font-family: "Tangerine", cursive;
+ font-weight: 400;
+ font-style: normal;
+ font-size: 75px;
+}
+
+#p1
+{
+	border: none;
+	width: 405px;
+}
+
+.row-1
+{
+	display: flex;
+	flex-direction: row;
+	gap: 51.5px;
+}
